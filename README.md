@@ -2,6 +2,8 @@
 
 Sistema completo de gestión escolar con frontend y backend profesional.
 
+<img width="1917" height="936" alt="image" src="https://github.com/user-attachments/assets/4e5b7645-1ff7-49fd-a20d-2b5471499754" />
+
 ## 🚀 Tecnologías
 
 ### Backend
